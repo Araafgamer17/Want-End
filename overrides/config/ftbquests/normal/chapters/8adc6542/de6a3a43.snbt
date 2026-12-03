@@ -1,0 +1,26 @@
+{
+	x: 3.0d,
+	y: 0.0d,
+	text: [
+		"Right Click the thing on a sapling."
+	],
+	dependencies: [
+		"f70734fe"
+	],
+	tasks: [{
+		uid: "f75f8fd0",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "thebetweenlands:swamp_talisman"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "9776fbdc",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

@@ -1,0 +1,18 @@
+{
+	title: "Crafting a Crafting Table Again!",
+	x: 9.0d,
+	y: 0.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"1da3e857"
+	],
+	tasks: [{
+		uid: "757ac433",
+		type: "item",
+		items: [{
+			item: "thebetweenlands:weedwood_workbench"
+		}]
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	x: -0.5d,
+	y: -1.0d,
+	dependencies: [
+		"514a8424"
+	],
+	tasks: [{
+		uid: "523c6cf6",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "galacticraftcore:schematic",
+			Damage: 1s
+		}],
+		ignore_nbt: 1b
+	}]
+}

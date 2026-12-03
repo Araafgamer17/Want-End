@@ -1,0 +1,14 @@
+{
+	x: -6.5d,
+	y: 0.0d,
+	dependencies: [
+		"a5e00f31"
+	],
+	tasks: [{
+		uid: "f60084b9",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:rocket_workbench"
+		}]
+	}]
+}

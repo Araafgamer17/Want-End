@@ -1,0 +1,19 @@
+{
+	x: 14.5d,
+	y: 0.0d,
+	dependencies: [
+		"5e80950f"
+	],
+	tasks: [{
+		uid: "8778173d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "thebetweenlands:octine_pickaxe"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

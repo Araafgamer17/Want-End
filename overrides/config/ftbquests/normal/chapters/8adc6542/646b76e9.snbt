@@ -1,0 +1,19 @@
+{
+	x: 12.0d,
+	y: 3.5d,
+	dependencies: [
+		"e0a972c1"
+	],
+	tasks: [{
+		uid: "b6c4d2db",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "thebetweenlands:bone_chestplate"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

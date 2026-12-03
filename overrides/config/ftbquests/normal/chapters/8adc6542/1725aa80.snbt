@@ -1,0 +1,27 @@
+{
+	title: "The Spirit Tree",
+	x: 23.0d,
+	y: 0.0d,
+	dependencies: [
+		"999aaa97"
+	],
+	tasks: [{
+		uid: "fbb6fc76",
+		type: "item",
+		items: [{
+			item: "thebetweenlands:sapling_spirit_tree"
+		}]
+	},
+	{
+		uid: "b6d55830",
+		type: "kill",
+		icon: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "thebetweenlands:spirit_tree_face_large_mask"
+		},
+		entity: "thebetweenlands:spirit_tree_face_large",
+		value: 1L
+	}]
+}

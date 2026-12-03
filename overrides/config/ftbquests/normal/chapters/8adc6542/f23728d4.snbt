@@ -1,0 +1,19 @@
+{
+	x: 14.0d,
+	y: -1.0d,
+	dependencies: [
+		"7b30606d"
+	],
+	tasks: [{
+		uid: "41a38644",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "thebetweenlands:predator_bow"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,14 @@
+{
+	x: -8.5d,
+	y: 2.0d,
+	dependencies: [
+		"e7c3f75a"
+	],
+	tasks: [{
+		uid: "ac0f9bd9",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:oxygen_compressor"
+		}]
+	}]
+}

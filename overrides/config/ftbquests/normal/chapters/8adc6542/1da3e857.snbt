@@ -1,0 +1,24 @@
+{
+	title: "Getting wood Again!",
+	x: 7.5d,
+	y: 0.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"b6e686f7"
+	],
+	tasks: [{
+		uid: "12073fcb",
+		type: "item",
+		items: [{
+			item: "thebetweenlands:log_weedwood 1 12"
+		}],
+		consume_items: false
+	}],
+	rewards: [{
+		uid: "7b60f936",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

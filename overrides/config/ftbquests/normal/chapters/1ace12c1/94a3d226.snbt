@@ -1,0 +1,14 @@
+{
+	x: -5.0d,
+	y: -3.0d,
+	dependencies: [
+		"a5e00f31"
+	],
+	tasks: [{
+		uid: "a0e5fe32",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:oxygen_mask"
+		}]
+	}]
+}

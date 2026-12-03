@@ -1,0 +1,19 @@
+{
+	x: -8.0d,
+	y: 3.0d,
+	dependencies: [
+		"961382e4"
+	],
+	tasks: [{
+		uid: "9368de9a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "galacticraftcore:oxygen_tank_light_full"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

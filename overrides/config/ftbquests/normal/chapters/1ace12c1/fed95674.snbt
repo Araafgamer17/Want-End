@@ -1,0 +1,19 @@
+{
+	x: -10.5d,
+	y: -1.5d,
+	dependencies: [
+		"a5e00f31"
+	],
+	tasks: [{
+		uid: "9ea9d089",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "galacticraftplanets:thermal_padding",
+			Damage: 3s
+		}],
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,14 @@
+{
+	x: 18.5d,
+	y: -1.0d,
+	dependencies: [
+		"589a7038"
+	],
+	tasks: [{
+		uid: "b11fced5",
+		type: "item",
+		items: [{
+			item: "thebetweenlands:aqua_middle_gem"
+		}]
+	}]
+}

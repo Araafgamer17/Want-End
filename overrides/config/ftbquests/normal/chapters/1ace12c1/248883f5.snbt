@@ -1,0 +1,25 @@
+{
+	title: "Discover Life",
+	x: -0.5d,
+	y: 1.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"e2977b79"
+	],
+	tasks: [{
+		uid: "05f01d4c",
+		type: "kill",
+		icon: {
+			id: "minecraft:spawn_egg",
+			tag: {
+				EntityTag: {
+					id: "galacticraftcore:alien_villager"
+				}
+			}
+		},
+		entity: "galacticraftcore:alien_villager",
+		value: 1L
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	x: -5.0d,
+	y: 1.0d,
+	dependencies: [
+		"d940ccb8"
+	],
+	tasks: [{
+		uid: "91372525",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "galacticraftcore:fuel_canister_partial",
+			Damage: 1s
+		}],
+		ignore_nbt: 1b
+	}]
+}

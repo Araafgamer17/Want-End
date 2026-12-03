@@ -1,0 +1,18 @@
+{
+	x: 0.5d,
+	y: 0.0d,
+	dependencies: [
+		"43b89c96"
+	],
+	tasks: [{
+		uid: "c565b246",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "galacticraftplanets:rocket_t2"
+		}],
+		ignore_nbt: 1b
+	}]
+}

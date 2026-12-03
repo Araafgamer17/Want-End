@@ -1,0 +1,13 @@
+{
+	x: -2.0d,
+	y: 0.0d,
+	dependencies: [
+		"e2977b79"
+	],
+	tasks: [{
+		uid: "ac53895a",
+		type: "kill",
+		entity: "galacticraftcore:evolved_skeleton_boss",
+		value: 1L
+	}]
+}

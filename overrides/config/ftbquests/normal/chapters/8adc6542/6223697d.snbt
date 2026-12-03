@@ -1,0 +1,19 @@
+{
+	x: 17.0d,
+	y: -1.0d,
+	dependencies: [
+		"e15c769c"
+	],
+	tasks: [{
+		uid: "ccd47ac3",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "thebetweenlands:octine_shield"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

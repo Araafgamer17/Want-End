@@ -1,0 +1,18 @@
+{
+	title: "Lite Lighter",
+	x: 13.0d,
+	y: 0.0d,
+	text: [
+		"Use to light moss."
+	],
+	dependencies: [
+		"29933c66"
+	],
+	tasks: [{
+		uid: "3d2c41a3",
+		type: "item",
+		items: [{
+			item: "thebetweenlands:octine_ingot"
+		}]
+	}]
+}

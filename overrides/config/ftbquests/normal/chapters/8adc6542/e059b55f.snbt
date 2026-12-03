@@ -1,0 +1,19 @@
+{
+	x: 16.5d,
+	y: -2.5d,
+	dependencies: [
+		"7b30606d"
+	],
+	tasks: [{
+		uid: "02e10952",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "thebetweenlands:syrmorite_chestplate"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

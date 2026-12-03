@@ -1,0 +1,14 @@
+{
+	x: 21.5d,
+	y: 1.0d,
+	dependencies: [
+		"589a7038"
+	],
+	tasks: [{
+		uid: "92093d70",
+		type: "item",
+		items: [{
+			item: "thebetweenlands:crimson_middle_gem"
+		}]
+	}]
+}

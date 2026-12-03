@@ -1,0 +1,14 @@
+{
+	title: "New Zombie",
+	x: 10.5d,
+	y: -1.5d,
+	dependencies: [
+		"23ac7978"
+	],
+	tasks: [{
+		uid: "e4eaf328",
+		type: "kill",
+		entity: "thebetweenlands:swamp_hag",
+		value: 1L
+	}]
+}

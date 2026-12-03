@@ -1,0 +1,14 @@
+{
+	x: 14.5d,
+	y: 1.5d,
+	dependencies: [
+		"d9b2d3e7"
+	],
+	tasks: [{
+		uid: "13d4c7a0",
+		type: "item",
+		items: [{
+			item: "thebetweenlands:green_middle_gem"
+		}]
+	}]
+}

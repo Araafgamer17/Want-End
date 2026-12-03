@@ -1,0 +1,14 @@
+{
+	x: -6.5d,
+	y: -3.0d,
+	dependencies: [
+		"a5e00f31"
+	],
+	tasks: [{
+		uid: "8637cc60",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:oxygen_gear"
+		}]
+	}]
+}

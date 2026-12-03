@@ -1,0 +1,28 @@
+{
+	x: 6.0d,
+	y: 0.0d,
+	text: [
+		"You need this very much. If you don't eat this you will be sick."
+	],
+	dependencies: [
+		"0d8e5ea5"
+	],
+	tasks: [{
+		uid: "781e114d",
+		type: "item",
+		items: [{
+			item: "thebetweenlands:sap_ball"
+		}]
+	}],
+	rewards: [{
+		uid: "6ff310ca",
+		type: "item",
+		item: "thebetweenlands:sap_ball",
+		count: 16
+	},
+	{
+		uid: "f5a087df",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

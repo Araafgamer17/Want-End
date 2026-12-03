@@ -1,0 +1,15 @@
+{
+	x: -5.0d,
+	y: 0.0d,
+	dependencies: [
+		"e3689dd0"
+	],
+	tasks: [{
+		uid: "632f68ab",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:landing_pad"
+		}],
+		count: 9L
+	}]
+}

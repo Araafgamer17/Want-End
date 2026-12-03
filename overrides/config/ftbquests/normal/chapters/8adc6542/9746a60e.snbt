@@ -1,0 +1,19 @@
+{
+	x: 10.0d,
+	y: 2.0d,
+	dependencies: [
+		"e0a972c1"
+	],
+	tasks: [{
+		uid: "a9ad470a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "thebetweenlands:bone_sword"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

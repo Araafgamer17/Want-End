@@ -1,0 +1,14 @@
+{
+	x: 13.5d,
+	y: 1.0d,
+	dependencies: [
+		"d9b2d3e7"
+	],
+	tasks: [{
+		uid: "edb3aa24",
+		type: "item",
+		items: [{
+			item: "thebetweenlands:purifier"
+		}]
+	}]
+}

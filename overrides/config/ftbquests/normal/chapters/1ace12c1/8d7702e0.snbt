@@ -1,0 +1,14 @@
+{
+	x: 1.0d,
+	y: 1.0d,
+	dependencies: [
+		"248883f5"
+	],
+	tasks: [{
+		uid: "b1c26f79",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:item_basic_moon 1 2"
+		}]
+	}]
+}

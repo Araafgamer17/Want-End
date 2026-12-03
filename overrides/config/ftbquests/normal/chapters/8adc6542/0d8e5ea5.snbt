@@ -1,0 +1,17 @@
+{
+	x: 4.5d,
+	y: 0.0d,
+	dependencies: [
+		"de6a3a43"
+	],
+	tasks: [{
+		uid: "3af8e204",
+		type: "dimension",
+		dim: 20
+	}],
+	rewards: [{
+		uid: "6e52d6a0",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

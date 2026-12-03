@@ -1,0 +1,14 @@
+{
+	x: 12.0d,
+	y: 0.0d,
+	dependencies: [
+		"23ac7978"
+	],
+	tasks: [{
+		uid: "03a2566f",
+		type: "item",
+		items: [{
+			item: "thebetweenlands:sulfur_furnace"
+		}]
+	}]
+}

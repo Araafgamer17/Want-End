@@ -1,0 +1,13 @@
+{
+	x: -12.5d,
+	y: 0.0d,
+	shape: "hexagon",
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "3e7048d3",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:aluminum_wire"
+		}]
+	}]
+}

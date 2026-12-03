@@ -1,0 +1,14 @@
+{
+	x: 15.5d,
+	y: 1.5d,
+	dependencies: [
+		"d9b2d3e7"
+	],
+	tasks: [{
+		uid: "e425f932",
+		type: "item",
+		items: [{
+			item: "thebetweenlands:items_misc 1 19"
+		}]
+	}]
+}

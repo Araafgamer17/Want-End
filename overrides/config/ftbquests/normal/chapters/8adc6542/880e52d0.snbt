@@ -1,0 +1,38 @@
+{
+	x: 17.5d,
+	y: 2.0d,
+	dependencies: [
+		"15e2a952"
+	],
+	tasks: [{
+		uid: "502b4f23",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "thebetweenlands:valonite_greataxe",
+			tag: {
+				Corrosion: 1
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "a71a364f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {
+					AS_Amulet_HolderLeast: -9127485479565748082L,
+					AS_Amulet_HolderMost: -6924829038685505494L
+				}
+			},
+			id: "thebetweenlands:ring_of_flight",
+			tag: {
+				ringActive: 0b
+			}
+		}
+	}]
+}

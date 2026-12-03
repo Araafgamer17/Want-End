@@ -1,0 +1,14 @@
+{
+	x: 17.5d,
+	y: 0.0d,
+	dependencies: [
+		"e15c769c"
+	],
+	tasks: [{
+		uid: "6df175e1",
+		type: "kill",
+		title: "Hard to Kill!",
+		entity: "thebetweenlands:wight",
+		value: 1L
+	}]
+}

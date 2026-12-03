@@ -1,0 +1,14 @@
+{
+	x: 9.5d,
+	y: -1.0d,
+	dependencies: [
+		"a71a9aa0"
+	],
+	tasks: [{
+		uid: "4780aa0b",
+		type: "item",
+		items: [{
+			item: "thebetweenlands:weedwood_chest"
+		}]
+	}]
+}

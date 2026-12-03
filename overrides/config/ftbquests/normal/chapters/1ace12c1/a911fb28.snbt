@@ -1,0 +1,14 @@
+{
+	x: -3.5d,
+	y: 1.0d,
+	dependencies: [
+		"24432612"
+	],
+	tasks: [{
+		uid: "510b490f",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:fuel_loader"
+		}]
+	}]
+}

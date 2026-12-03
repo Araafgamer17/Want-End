@@ -1,0 +1,26 @@
+{
+	title: "The Wight Fortress",
+	x: 20.5d,
+	y: 0.0d,
+	dependencies: [
+		"589a7038"
+	],
+	tasks: [{
+		uid: "ce22bafd",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "thebetweenlands:shockwave_sword"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "e32c64a0",
+		type: "kill",
+		entity: "thebetweenlands:fortress_boss",
+		value: 1L
+	}]
+}

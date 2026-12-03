@@ -1,0 +1,16 @@
+{
+	icon: "thebetweenlands:angry_pebble",
+	x: 0.0d,
+	y: 0.0d,
+	tasks: [{
+		uid: "25b2b12a",
+		type: "kill",
+		entity: "thebetweenlands:dark_druid",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "a7b096c3",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

@@ -1,0 +1,25 @@
+{
+	x: 24.5d,
+	y: 0.0d,
+	dependencies: [
+		"1725aa80"
+	],
+	tasks: [{
+		uid: "b5814450",
+		type: "kill",
+		entity: "thebetweenlands:sludge_menace",
+		value: 1L
+	},
+	{
+		uid: "5bc8ec4f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "thebetweenlands:ring_of_dispersion"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

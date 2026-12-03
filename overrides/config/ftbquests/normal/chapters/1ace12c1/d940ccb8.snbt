@@ -1,0 +1,14 @@
+{
+	x: -6.5d,
+	y: 1.0d,
+	dependencies: [
+		"a5e00f31"
+	],
+	tasks: [{
+		uid: "e187f693",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:refinery"
+		}]
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	x: 9.5d,
+	y: 1.0d,
+	dependencies: [
+		"a71a9aa0"
+	],
+	tasks: [{
+		uid: "3320612b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "thebetweenlands:weedwood_rowboat"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,7 @@
+{
+	title: "Galaxy",
+	icon: "galacticraftcore:item_basic_moon 1 2",
+	always_invisible: false,
+	group: 0,
+	default_quest_shape: ""
+}

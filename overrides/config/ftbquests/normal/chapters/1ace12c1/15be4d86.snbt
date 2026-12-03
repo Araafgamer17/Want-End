@@ -1,0 +1,17 @@
+{
+	x: -1.0d,
+	y: 2.0d,
+	text: [
+		"You get this by mining Fallen meteor."
+	],
+	dependencies: [
+		"e2977b79"
+	],
+	tasks: [{
+		uid: "0eb7db10",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:meteoric_iron_raw"
+		}]
+	}]
+}

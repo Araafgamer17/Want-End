@@ -1,0 +1,14 @@
+{
+	x: 13.5d,
+	y: 2.0d,
+	dependencies: [
+		"da8a002e"
+	],
+	tasks: [{
+		uid: "20924296",
+		type: "item",
+		items: [{
+			item: "thebetweenlands:animator"
+		}]
+	}]
+}

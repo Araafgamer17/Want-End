@@ -1,0 +1,20 @@
+{
+	x: 20.5d,
+	y: -1.5d,
+	dependencies: [
+		"0c333d6e"
+	],
+	tasks: [{
+		uid: "ba09018d",
+		type: "item",
+		items: [{
+			item: "thebetweenlands:mummy_bait"
+		}]
+	},
+	{
+		uid: "053f222f",
+		type: "kill",
+		entity: "thebetweenlands:dreadful_mummy",
+		value: 1L
+	}]
+}

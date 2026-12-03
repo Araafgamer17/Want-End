@@ -1,0 +1,22 @@
+{
+	x: 16.5d,
+	y: 2.5d,
+	dependencies: [
+		"15e2a952"
+	],
+	tasks: [{
+		uid: "ef0c8c0b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "thebetweenlands:valonite_sword",
+			tag: {
+				Corrosion: 3
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}
