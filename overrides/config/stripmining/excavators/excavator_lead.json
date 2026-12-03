@@ -1,0 +1,23 @@
+{
+  "name": "lead",
+  "displayName": "Lead Excavator",
+  "craftingMaterial": "ingotLead",
+  "breakarea": {
+    "height": 3,
+    "width": 3
+  },
+  "color": {
+    "red": 94,
+    "green": 100,
+    "blue": 121
+  },
+  "tier": 2,
+  "harvestLevel": 1,
+  "durability": 200,
+  "efficiency": 5.0,
+  "damage": 4.5,
+  "attackspeed": -3.1,
+  "enchantability": 9,
+  "enchantable": true,
+  "repairable": true
+}
