@@ -1,0 +1,19 @@
+{
+	x: 27.0d,
+	y: 5.5d,
+	dependencies: [
+		"df8c9ab7"
+	],
+	tasks: [{
+		uid: "6587bb6a",
+		type: "item",
+		items: [{
+			item: "storagenetwork:storage_kabel"
+		}]
+	}],
+	rewards: [{
+		uid: "cc0169bd",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

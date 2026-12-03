@@ -1,0 +1,23 @@
+{
+	x: -7.0d,
+	y: 0.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"64d78b92"
+	],
+	tasks: [{
+		uid: "fcab1051",
+		type: "item",
+		items: [{
+			item: "minecraft:log"
+		}]
+	}],
+	rewards: [{
+		uid: "fc6f701e",
+		type: "item",
+		item: "minecraft:stick",
+		count: 16
+	}]
+}

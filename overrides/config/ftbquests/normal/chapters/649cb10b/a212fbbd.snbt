@@ -1,0 +1,22 @@
+{
+	x: 9.5d,
+	y: 11.0d,
+	dependencies: [
+		"3a751a5f"
+	],
+	tasks: [{
+		uid: "94b2d774",
+		type: "item",
+		items: [{
+			id: "ironbackpacks:upgrade",
+			tag: {
+				upgrade: "ironbackpacks:extra_upgrade"
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "fa6bc0a5",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

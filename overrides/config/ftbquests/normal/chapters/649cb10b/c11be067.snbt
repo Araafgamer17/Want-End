@@ -1,0 +1,19 @@
+{
+	x: 25.5d,
+	y: 2.5d,
+	dependencies: [
+		"5e40147f"
+	],
+	tasks: [{
+		uid: "a044cf0b",
+		type: "item",
+		items: [{
+			item: "storagenetwork:request"
+		}]
+	}],
+	rewards: [{
+		uid: "ed6b7321",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

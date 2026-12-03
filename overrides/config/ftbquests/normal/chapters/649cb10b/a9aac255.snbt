@@ -1,0 +1,31 @@
+{
+	x: 17.5d,
+	y: -2.5d,
+	dependencies: [
+		"31c0c553"
+	],
+	tasks: [{
+		uid: "e102d4bd",
+		type: "kill",
+		icon: "twilightforest:trophy 1 4",
+		entity: "twilightforest:knight_phantom",
+		value: 1L
+	},
+	{
+		uid: "8236fdce",
+		type: "item",
+		items: [{
+			item: "twilightforest:trophy 1 4"
+		}]
+	}],
+	rewards: [{
+		uid: "542486cb",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "twilightforest:knightmetal_pickaxe"
+		}
+	}]
+}

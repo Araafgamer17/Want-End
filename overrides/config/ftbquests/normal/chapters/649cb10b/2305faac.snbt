@@ -1,0 +1,22 @@
+{
+	x: 17.0d,
+	y: 2.0d,
+	dependencies: [
+		"e2badf59"
+	],
+	tasks: [{
+		uid: "06bb8144",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					amount: 0
+				},
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "bountifulbaubles:ringflywheeladvanced"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

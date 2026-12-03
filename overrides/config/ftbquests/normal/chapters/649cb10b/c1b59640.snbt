@@ -1,0 +1,41 @@
+{
+	title: "ENTERING MACHINE AGE",
+	x: -2.5d,
+	y: 0.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"89f7525a"
+	],
+	tasks: [{
+		uid: "05abf563",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "mekanism:machineblock",
+			Damage: 8s
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "8d72b9af",
+		type: "item",
+		items: [{
+			item: "enderio:block_simple_stirling_generator"
+		}]
+	}],
+	rewards: [{
+		uid: "a37e0c80",
+		type: "item",
+		item: "minecraft:redstone",
+		count: 32
+	},
+	{
+		uid: "003a1b8a",
+		type: "xp_levels",
+		xp_levels: 5
+	}]
+}

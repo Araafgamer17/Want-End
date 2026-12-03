@@ -1,0 +1,19 @@
+{
+	x: 20.5d,
+	y: 2.5d,
+	dependencies: [
+		"5e40147f"
+	],
+	tasks: [{
+		uid: "04da93b1",
+		type: "item",
+		items: [{
+			item: "refinedstorage:quartz_enriched_iron"
+		}]
+	}],
+	rewards: [{
+		uid: "85cf1d37",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

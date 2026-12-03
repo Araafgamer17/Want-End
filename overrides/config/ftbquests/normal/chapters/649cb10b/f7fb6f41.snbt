@@ -1,0 +1,27 @@
+{
+	x: 14.0d,
+	y: 5.0d,
+	dependencies: [
+		"e2badf59"
+	],
+	tasks: [{
+		uid: "8663bb81",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "potionfingers:ring",
+			tag: {
+				effect: "minecraft:haste"
+			},
+			Damage: 1s
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "66f0e04f",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

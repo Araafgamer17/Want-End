@@ -1,0 +1,25 @@
+{
+	x: -3.5d,
+	y: 9.5d,
+	dependencies: [
+		"81a38c81"
+	],
+	tasks: [{
+		uid: "877bd5bd",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "deepmoblearning:data_model_enderman"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "2666aad1",
+		type: "item",
+		item: "minecraft:ender_pearl",
+		count: 16
+	}]
+}

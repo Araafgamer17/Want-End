@@ -1,0 +1,36 @@
+{
+	icon: {
+		ForgeCaps: {
+			"astralsorcery:cap_item_amulet_holder": {}
+		},
+		id: "refinedstorage:controller",
+		tag: {
+			Energy: 32000
+		},
+		Damage: 1s
+	},
+	x: 20.5d,
+	y: 4.0d,
+	dependencies: [
+		"58060f2a"
+	],
+	tasks: [{
+		uid: "2434b7fb",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "refinedstorage:controller",
+			tag: {
+				Energy: 0
+			}
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "c7276e4c",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

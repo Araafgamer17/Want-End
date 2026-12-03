@@ -1,0 +1,19 @@
+{
+	x: 33.0d,
+	y: 7.5d,
+	dependencies: [
+		"25e167de"
+	],
+	tasks: [{
+		uid: "9a943e60",
+		type: "item",
+		items: [{
+			item: "functionalstoragelegacy:wireless_pushing_upgrade"
+		}]
+	}],
+	rewards: [{
+		uid: "03a31afc",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

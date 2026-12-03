@@ -1,0 +1,28 @@
+{
+	x: 10.5d,
+	y: -6.75d,
+	dependencies: [
+		"f7fd58b7",
+		"dfa3cbd8"
+	],
+	tasks: [{
+		uid: "d0b234a7",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "redstonearsenal:tool.sword_flux",
+			tag: {
+				Energy: 320000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "fe6cf634",
+		type: "xp_levels",
+		xp_levels: 15
+	}]
+}

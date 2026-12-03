@@ -1,0 +1,25 @@
+{
+	x: -0.5d,
+	y: 3.5d,
+	dependencies: [
+		"81a38c81"
+	],
+	tasks: [{
+		uid: "77eb8781",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "deepmoblearning:data_model_creeper"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "7187adf0",
+		type: "item",
+		item: "minecraft:gunpowder",
+		count: 16
+	}]
+}

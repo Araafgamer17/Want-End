@@ -1,0 +1,19 @@
+{
+	x: 4.5d,
+	y: -2.0d,
+	dependencies: [
+		"620079ee"
+	],
+	tasks: [{
+		uid: "65db2cae",
+		type: "item",
+		items: [{
+			item: "waystones:waystone"
+		}]
+	}],
+	rewards: [{
+		uid: "1e032c57",
+		type: "xp_levels",
+		xp_levels: 5
+	}]
+}

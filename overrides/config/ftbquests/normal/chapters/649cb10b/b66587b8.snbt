@@ -1,0 +1,19 @@
+{
+	x: 23.5d,
+	y: 4.0d,
+	dependencies: [
+		"b5258b94"
+	],
+	tasks: [{
+		uid: "bae85a7e",
+		type: "item",
+		items: [{
+			item: "refinedstorage:wireless_transmitter"
+		}]
+	}],
+	rewards: [{
+		uid: "8e9f4522",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

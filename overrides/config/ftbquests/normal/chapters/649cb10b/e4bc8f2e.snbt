@@ -1,0 +1,27 @@
+{
+	x: 12.5d,
+	y: 6.5d,
+	dependencies: [
+		"e2badf59"
+	],
+	tasks: [{
+		uid: "e33f51f3",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "cyclicmagic:charm_fire",
+			tag: {
+				baubleModifier: "violent"
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "b7dcfb33",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

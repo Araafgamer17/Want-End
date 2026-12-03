@@ -1,0 +1,19 @@
+{
+	x: 24.0d,
+	y: 7.0d,
+	dependencies: [
+		"b3fd2619"
+	],
+	tasks: [{
+		uid: "cf426a3d",
+		type: "item",
+		items: [{
+			item: "functionalstoragelegacy:fluid_1"
+		}]
+	}],
+	rewards: [{
+		uid: "066544db",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

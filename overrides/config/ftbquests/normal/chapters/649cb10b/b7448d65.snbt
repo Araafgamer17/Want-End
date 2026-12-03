@@ -1,0 +1,31 @@
+{
+	x: 19.0d,
+	y: -1.0d,
+	dependencies: [
+		"a9aac255"
+	],
+	tasks: [{
+		uid: "f6ff0da0",
+		type: "kill",
+		icon: "twilightforest:trophy 1 5",
+		entity: "twilightforest:snow_queen",
+		value: 1L
+	},
+	{
+		uid: "d0ed9cba",
+		type: "item",
+		items: [{
+			item: "twilightforest:trophy 1 5"
+		}]
+	}],
+	rewards: [{
+		uid: "c4992941",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "extrautils2:snowglobe"
+		}
+	}]
+}

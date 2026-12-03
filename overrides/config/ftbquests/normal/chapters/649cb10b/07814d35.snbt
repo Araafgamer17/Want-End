@@ -1,0 +1,27 @@
+{
+	x: 13.5d,
+	y: -6.75d,
+	dependencies: [
+		"295e28cb"
+	],
+	tasks: [{
+		uid: "b597efcc",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "redstonearsenal:util.quiver_flux",
+			tag: {
+				Energy: 320000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "b50fc031",
+		type: "xp_levels",
+		xp_levels: 10
+	}]
+}

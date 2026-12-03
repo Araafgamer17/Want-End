@@ -1,0 +1,29 @@
+{
+	x: 2.5d,
+	y: 7.5d,
+	dependencies: [
+		"81a38c81"
+	],
+	tasks: [{
+		uid: "f481fcb5",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "deepmoblearning:data_model_twilight_darkwood"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6392e64d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "twilightforest:phantom_chestplate"
+		}
+	}]
+}

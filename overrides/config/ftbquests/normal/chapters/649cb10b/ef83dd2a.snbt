@@ -1,0 +1,19 @@
+{
+	x: 27.0d,
+	y: 7.0d,
+	dependencies: [
+		"9607b74a"
+	],
+	tasks: [{
+		uid: "b5493d5c",
+		type: "item",
+		items: [{
+			item: "functionalstoragelegacy:storage_controller"
+		}]
+	}],
+	rewards: [{
+		uid: "ca81b30b",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

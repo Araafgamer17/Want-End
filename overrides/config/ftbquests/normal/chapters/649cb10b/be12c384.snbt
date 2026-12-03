@@ -1,0 +1,25 @@
+{
+	x: -1.0d,
+	y: -2.0d,
+	dependencies: [
+		"6e83206e",
+		"20970ef0"
+	],
+	tasks: [{
+		uid: "1cb8b071",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "cyclicmagic:tool_torch_launcher"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "0b0c37d4",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

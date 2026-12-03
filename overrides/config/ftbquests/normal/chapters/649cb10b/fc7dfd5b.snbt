@@ -1,0 +1,20 @@
+{
+	x: -6.5d,
+	y: 5.0d,
+	dependencies: [
+		"a8163c05"
+	],
+	tasks: [{
+		uid: "6637301e",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:extraction_chamber"
+		}]
+	}],
+	rewards: [{
+		uid: "5e114886",
+		type: "item",
+		item: "deepmoblearning:living_matter_overworldian",
+		count: 16
+	}]
+}

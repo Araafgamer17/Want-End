@@ -1,0 +1,20 @@
+{
+	x: 5.5d,
+	y: -6.0d,
+	dependencies: [
+		"64d78b92"
+	],
+	size: 1.5d,
+	tasks: [{
+		uid: "742bf152",
+		type: "item",
+		items: [{
+			item: "redstonearsenal:material"
+		}]
+	}],
+	rewards: [{
+		uid: "ae41a410",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

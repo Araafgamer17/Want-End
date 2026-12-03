@@ -1,0 +1,26 @@
+{
+	x: 20.5d,
+	y: -1.0d,
+	dependencies: [
+		"b7448d65"
+	],
+	tasks: [{
+		uid: "54aa36d6",
+		type: "kill",
+		icon: "twilightforest:trophy 1 6",
+		entity: "twilightforest:minoshroom",
+		value: 1L
+	},
+	{
+		uid: "a696619b",
+		type: "item",
+		items: [{
+			item: "twilightforest:trophy 1 6"
+		}]
+	}],
+	rewards: [{
+		uid: "405af0c3",
+		type: "item",
+		item: "tombstone:gemstone_of_familiar"
+	}]
+}

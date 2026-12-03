@@ -1,0 +1,27 @@
+{
+	x: 14.0d,
+	y: -2.5d,
+	dependencies: [
+		"5eb8b6aa"
+	],
+	tasks: [{
+		uid: "e5a20106",
+		type: "kill",
+		icon: "twilightforest:trophy 1 8",
+		entity: "twilightforest:quest_ram",
+		value: 1L
+	},
+	{
+		uid: "11816e8a",
+		type: "item",
+		items: [{
+			item: "twilightforest:trophy 1 8"
+		}]
+	}],
+	rewards: [{
+		uid: "53bc5fd3",
+		type: "item",
+		item: "cfm:trampoline",
+		count: 4
+	}]
+}

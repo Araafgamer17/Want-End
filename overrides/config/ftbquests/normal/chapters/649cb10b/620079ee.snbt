@@ -1,0 +1,24 @@
+{
+	x: 4.0d,
+	y: -1.0d,
+	dependencies: [
+		"d1d62ded"
+	],
+	tasks: [{
+		uid: "5927e72c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "waystones:warp_stone"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "168a8cb1",
+		type: "xp_levels",
+		xp_levels: 3
+	}]
+}

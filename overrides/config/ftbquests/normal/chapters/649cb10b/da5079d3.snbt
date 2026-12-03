@@ -1,0 +1,19 @@
+{
+	x: 2.5d,
+	y: 8.5d,
+	dependencies: [
+		"b6f271ee"
+	],
+	tasks: [{
+		uid: "4a856aa9",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:pristine_matter_twilight_darkwood"
+		}]
+	}],
+	rewards: [{
+		uid: "dc972bc0",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

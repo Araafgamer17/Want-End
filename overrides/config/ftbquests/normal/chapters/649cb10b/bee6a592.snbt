@@ -1,0 +1,14 @@
+{
+	x: 11.0d,
+	y: -1.0d,
+	shape: "rsquare",
+	dependencies: [
+		"ea4ad222"
+	],
+	size: 1.5d,
+	tasks: [{
+		uid: "0c71c46b",
+		type: "dimension",
+		dim: 7
+	}]
+}

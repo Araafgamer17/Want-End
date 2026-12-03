@@ -1,0 +1,20 @@
+{
+	x: 7.5d,
+	y: 6.5d,
+	dependencies: [
+		"0b0d5df0",
+		"2a584352"
+	],
+	tasks: [{
+		uid: "67f5e2f9",
+		type: "item",
+		items: [{
+			item: "fluxnetworks:fluxpoint"
+		}]
+	}],
+	rewards: [{
+		uid: "49f9c4b1",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

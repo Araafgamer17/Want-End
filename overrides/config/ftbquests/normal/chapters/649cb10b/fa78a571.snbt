@@ -1,0 +1,25 @@
+{
+	x: -0.5d,
+	y: 9.5d,
+	dependencies: [
+		"81a38c81"
+	],
+	tasks: [{
+		uid: "02013655",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "deepmoblearning:data_model_guardian"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "da3d7cb4",
+		type: "item",
+		item: "minecraft:prismarine_shard",
+		count: 16
+	}]
+}

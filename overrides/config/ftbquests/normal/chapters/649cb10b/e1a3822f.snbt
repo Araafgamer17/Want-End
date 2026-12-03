@@ -1,0 +1,20 @@
+{
+	x: -8.0d,
+	y: 4.5d,
+	dependencies: [
+		"a8163c05"
+	],
+	tasks: [{
+		uid: "7702859c",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:polymer_clay"
+		}],
+		count: 16L
+	}],
+	rewards: [{
+		uid: "2f04a2d3",
+		type: "xp_levels",
+		xp_levels: 4
+	}]
+}

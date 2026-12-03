@@ -1,0 +1,19 @@
+{
+	x: 32.5d,
+	y: 8.5d,
+	dependencies: [
+		"ef83dd2a"
+	],
+	tasks: [{
+		uid: "032a2e50",
+		type: "item",
+		items: [{
+			item: "functionalstoragelegacy:copper_upgrade"
+		}]
+	}],
+	rewards: [{
+		uid: "7d01ab11",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

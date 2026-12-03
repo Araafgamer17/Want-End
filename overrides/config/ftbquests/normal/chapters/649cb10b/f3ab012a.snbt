@@ -1,0 +1,19 @@
+{
+	x: 34.0d,
+	y: 5.5d,
+	dependencies: [
+		"ef83dd2a"
+	],
+	tasks: [{
+		uid: "de975300",
+		type: "item",
+		items: [{
+			item: "functionalstoragelegacy:netherite_upgrade"
+		}]
+	}],
+	rewards: [{
+		uid: "2e867a17",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

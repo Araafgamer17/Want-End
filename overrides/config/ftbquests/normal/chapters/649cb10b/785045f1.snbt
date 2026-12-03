@@ -1,0 +1,19 @@
+{
+	x: 34.0d,
+	y: 8.5d,
+	dependencies: [
+		"ef83dd2a"
+	],
+	tasks: [{
+		uid: "5f298144",
+		type: "item",
+		items: [{
+			item: "functionalstoragelegacy:gold_upgrade"
+		}]
+	}],
+	rewards: [{
+		uid: "29c9e0b2",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

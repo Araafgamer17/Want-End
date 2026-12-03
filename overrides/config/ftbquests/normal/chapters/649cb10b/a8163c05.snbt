@@ -1,0 +1,26 @@
+{
+	x: -6.5d,
+	y: 3.5d,
+	dependencies: [
+		"64d78b92"
+	],
+	size: 1.5d,
+	tasks: [{
+		uid: "6bad430b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "deepmoblearning:deep_learner"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6dc78fc3",
+		type: "item",
+		item: "deepmoblearning:polymer_clay",
+		count: 16
+	}]
+}

@@ -1,0 +1,48 @@
+{
+	x: 7.5d,
+	y: 0.0d,
+	dependencies: [
+		"41ac7c25",
+		"dde49ebe",
+		"e2badf59",
+		"6f4892f6"
+	],
+	size: 3.0d,
+	tasks: [{
+		uid: "4351655e",
+		type: "item",
+		items: [{
+			item: "minecraft:dragon_egg"
+		}]
+	}],
+	rewards: [{
+		uid: "1ce80cd1",
+		type: "xp_levels",
+		xp_levels: 60
+	},
+	{
+		uid: "5d1a3895",
+		type: "item",
+		item: {
+			id: "minecraft:written_book",
+			tag: {
+				pages: [
+					"{\"text\":\"Good Job, Beating the game. I am happy if you didn\\u0027t go to the Twilight Forest. Now should be a good time to go.\\n\\nYou can go by builting a portal.\\n4x4 hole filled with water and flower in eage of the portal and last drop a diamond in the water.\"}"
+				],
+				author: "Araafgamer17",
+				title: "Enter New World"
+			}
+		}
+	},
+	{
+		uid: "9d906ad5",
+		type: "command",
+		icon: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "thebetweenlands:swamp_talisman"
+		},
+		command: "data merge entity @s {bl_unlocked:1b}"
+	}]
+}

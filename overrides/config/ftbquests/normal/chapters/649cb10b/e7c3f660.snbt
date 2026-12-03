@@ -1,0 +1,25 @@
+{
+	x: -0.5d,
+	y: 7.5d,
+	dependencies: [
+		"81a38c81"
+	],
+	tasks: [{
+		uid: "b8d4c981",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "deepmoblearning:data_model_shulker"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "16e58415",
+		type: "item",
+		item: "minecraft:shulker_shell",
+		count: 8
+	}]
+}

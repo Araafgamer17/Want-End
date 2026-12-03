@@ -1,0 +1,27 @@
+{
+	x: 12.5d,
+	y: -4.0d,
+	dependencies: [
+		"295e28cb"
+	],
+	tasks: [{
+		uid: "1011e7a7",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "redstonearsenal:armor.legs_flux",
+			tag: {
+				Energy: 800000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "68be24dd",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

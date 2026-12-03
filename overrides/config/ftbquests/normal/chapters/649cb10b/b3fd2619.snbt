@@ -1,0 +1,24 @@
+{
+	x: 25.5d,
+	y: 7.0d,
+	dependencies: [
+		"df8c9ab7"
+	],
+	tasks: [{
+		uid: "343e3a74",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "storagenetwork:collector_remote"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "d4873cda",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

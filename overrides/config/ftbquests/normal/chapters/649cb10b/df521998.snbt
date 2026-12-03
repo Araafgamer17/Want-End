@@ -1,0 +1,19 @@
+{
+	x: 20.5d,
+	y: 5.5d,
+	dependencies: [
+		"ad9a0e47"
+	],
+	tasks: [{
+		uid: "c8db4fa8",
+		type: "item",
+		items: [{
+			item: "refinedstorage:disk_drive"
+		}]
+	}],
+	rewards: [{
+		uid: "ac8b1ad5",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

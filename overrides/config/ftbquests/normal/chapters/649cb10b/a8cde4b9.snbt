@@ -1,0 +1,27 @@
+{
+	icon: "twilightforest:trophy 1 2",
+	x: 16.0d,
+	y: -1.0d,
+	dependencies: [
+		"483ed8f3",
+		"591557ae"
+	],
+	tasks: [{
+		uid: "1afd7542",
+		type: "kill",
+		entity: "twilightforest:hydra",
+		value: 1L
+	},
+	{
+		uid: "27903765",
+		type: "item",
+		items: [{
+			item: "twilightforest:trophy 1 2"
+		}]
+	}],
+	rewards: [{
+		uid: "fcd1fc49",
+		type: "xp_levels",
+		xp_levels: 13
+	}]
+}

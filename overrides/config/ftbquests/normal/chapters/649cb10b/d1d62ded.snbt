@@ -1,0 +1,26 @@
+{
+	x: 3.5d,
+	y: 0.0d,
+	shape: "rsquare",
+	dependencies: [
+		"770b93d2",
+		"dbf4d009"
+	],
+	tasks: [{
+		uid: "3fe566b4",
+		type: "dimension",
+		dim: -1
+	},
+	{
+		uid: "35490169",
+		type: "item",
+		items: [{
+			item: "minecraft:quartz"
+		}]
+	}],
+	rewards: [{
+		uid: "2b389bf8",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

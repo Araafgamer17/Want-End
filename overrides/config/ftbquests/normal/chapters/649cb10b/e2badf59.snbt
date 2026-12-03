@@ -1,0 +1,23 @@
+{
+	icon: {
+		ForgeCaps: {
+			"astralsorcery:cap_item_amulet_holder": {}
+		},
+		id: "bountifulbaubles:trinketobsidianskull"
+	},
+	x: 13.5d,
+	y: 3.5d,
+	dependencies: [
+		"64d78b92"
+	],
+	size: 1.5d,
+	tasks: [{
+		uid: "f82f30b3",
+		type: "checkmark"
+	}],
+	rewards: [{
+		uid: "69e8959e",
+		type: "xp_levels",
+		xp_levels: 5
+	}]
+}

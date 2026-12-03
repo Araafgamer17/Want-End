@@ -1,0 +1,23 @@
+{
+	x: 2.0d,
+	y: -1.0d,
+	text: [
+		"You know what do now. Right?"
+	],
+	dependencies: [
+		"f47781fc"
+	],
+	tasks: [{
+		uid: "994f5fec",
+		type: "item",
+		items: [{
+			item: "supersoundmuffler:sound_muffler"
+		}]
+	}],
+	rewards: [{
+		uid: "6c930944",
+		type: "item",
+		item: "minecraft:string",
+		count: 3
+	}]
+}
