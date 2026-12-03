@@ -1,0 +1,25 @@
+{
+	x: -5.5d,
+	y: 0.0d,
+	dependencies: [
+		"c2beb458"
+	],
+	tasks: [{
+		uid: "e399155b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "minecraft:stone_pickaxe"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "f723cc81",
+		type: "item",
+		item: "minecraft:apple",
+		count: 16
+	}]
+}

@@ -1,0 +1,32 @@
+{
+	x: 12.0d,
+	y: 0.5d,
+	dependencies: [
+		"ea4ad222"
+	],
+	tasks: [{
+		uid: "121ad7f6",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "mekanism:jetpack"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "ab7106df",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "mekanism:gastank",
+			tag: {
+				tier: 0
+			}
+		}
+	}]
+}

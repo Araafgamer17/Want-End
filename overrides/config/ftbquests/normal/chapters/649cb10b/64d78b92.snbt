@@ -1,0 +1,39 @@
+{
+	x: -9.0d,
+	y: 0.0d,
+	shape: "diamond",
+	text: [
+		"THANK YOU FOR DOWNLOADING MY MODPACK."
+	],
+	size: 2.0d,
+	tasks: [{
+		uid: "a57070af",
+		type: "checkmark",
+		title: "START",
+		icon: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "ftbquests:custom_icon",
+			tag: {
+				icon: "ftblib:textures/icons/support.png"
+			}
+		}
+	}],
+	rewards: [{
+		uid: "1b4cbd77",
+		type: "xp_levels",
+		xp_levels: 5
+	},
+	{
+		uid: "d8ca4fb5",
+		type: "item",
+		item: "minecraft:sapling"
+	},
+	{
+		uid: "108a8aac",
+		type: "item",
+		item: "minecraft:apple",
+		count: 8
+	}]
+}

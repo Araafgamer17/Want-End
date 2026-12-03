@@ -1,0 +1,19 @@
+{
+	x: 2.5d,
+	y: 10.5d,
+	dependencies: [
+		"b289be3f"
+	],
+	tasks: [{
+		uid: "0b8bade0",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:pristine_matter_twilight_glacier"
+		}]
+	}],
+	rewards: [{
+		uid: "f2405fd1",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

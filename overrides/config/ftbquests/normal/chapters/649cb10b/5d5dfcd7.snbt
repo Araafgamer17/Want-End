@@ -1,0 +1,19 @@
+{
+	x: 16.0d,
+	y: 10.0d,
+	dependencies: [
+		"881e94ee"
+	],
+	tasks: [{
+		uid: "3df260a6",
+		type: "item",
+		items: [{
+			item: "bhc:blue_heart_canister"
+		}]
+	}],
+	rewards: [{
+		uid: "dcf603b2",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

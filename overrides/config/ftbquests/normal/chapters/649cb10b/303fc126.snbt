@@ -1,0 +1,25 @@
+{
+	title: "Good. Your smart!",
+	x: 2.0d,
+	y: -2.0d,
+	dependencies: [
+		"dbf4d009"
+	],
+	tasks: [{
+		uid: "ed94a6a6",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "supersoundmuffler:sound_muffler_bauble"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "29491b34",
+		type: "xp_levels",
+		xp_levels: 10
+	}]
+}

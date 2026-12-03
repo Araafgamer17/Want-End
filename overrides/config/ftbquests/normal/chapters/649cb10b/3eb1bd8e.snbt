@@ -1,0 +1,25 @@
+{
+	x: -0.5d,
+	y: 5.5d,
+	dependencies: [
+		"81a38c81"
+	],
+	tasks: [{
+		uid: "ad878628",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "deepmoblearning:data_model_blaze"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "f252fd19",
+		type: "item",
+		item: "minecraft:blaze_rod",
+		count: 16
+	}]
+}

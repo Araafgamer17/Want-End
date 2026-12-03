@@ -1,0 +1,25 @@
+{
+	x: 1.0d,
+	y: 9.5d,
+	dependencies: [
+		"81a38c81"
+	],
+	tasks: [{
+		uid: "93458534",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "deepmoblearning:data_model_thermal_elemental"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "389fc095",
+		type: "item",
+		item: "twilightforest:ice_bomb",
+		count: 16
+	}]
+}

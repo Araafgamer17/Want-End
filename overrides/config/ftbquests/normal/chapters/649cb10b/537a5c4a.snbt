@@ -1,0 +1,25 @@
+{
+	x: -2.5d,
+	y: -5.5d,
+	dependencies: [
+		"3ca88851"
+	],
+	tasks: [{
+		uid: "c83e5f33",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "ebwizardry:magic_wand"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "b93a1567",
+		type: "item",
+		item: "ebwizardry:magic_crystal",
+		count: 4
+	}]
+}

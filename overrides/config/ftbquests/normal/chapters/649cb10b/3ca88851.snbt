@@ -1,0 +1,22 @@
+{
+	x: -2.5d,
+	y: -4.0d,
+	text: [
+		"From Flower??"
+	],
+	dependencies: [
+		"6e83206e"
+	],
+	tasks: [{
+		uid: "af2a6b94",
+		type: "item",
+		items: [{
+			item: "ebwizardry:magic_crystal"
+		}]
+	}],
+	rewards: [{
+		uid: "ae78b140",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

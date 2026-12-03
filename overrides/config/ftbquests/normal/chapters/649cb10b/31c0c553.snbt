@@ -1,0 +1,26 @@
+{
+	x: 17.5d,
+	y: -1.0d,
+	dependencies: [
+		"a8cde4b9"
+	],
+	tasks: [{
+		uid: "33f8191d",
+		type: "kill",
+		icon: "twilightforest:trophy 1 3",
+		entity: "twilightforest:ur_ghast",
+		value: 1L
+	},
+	{
+		uid: "c04f752a",
+		type: "item",
+		items: [{
+			item: "twilightforest:trophy 1 3"
+		}]
+	}],
+	rewards: [{
+		uid: "bfebefc4",
+		type: "xp_levels",
+		xp_levels: 16
+	}]
+}

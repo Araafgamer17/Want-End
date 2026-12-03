@@ -1,0 +1,24 @@
+{
+	x: 12.0d,
+	y: -8.5d,
+	dependencies: [
+		"295e28cb"
+	],
+	tasks: [{
+		uid: "59169aa6",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "ironjetpacks:wood_jetpack"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "f1d09ad2",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

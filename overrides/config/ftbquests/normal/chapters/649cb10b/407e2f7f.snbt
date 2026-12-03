@@ -1,0 +1,25 @@
+{
+	x: -11.5d,
+	y: -3.0d,
+	shape: "gear",
+	can_repeat: true,
+	dependencies: [
+		"64d78b92"
+	],
+	tasks: [{
+		uid: "f14f1c3a",
+		type: "checkmark",
+		title: "GOOD LUCK",
+		icon: "minecraft:double_plant"
+	}],
+	rewards: [{
+		uid: "784ac849",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "ftbquests:book"
+		}
+	}]
+}

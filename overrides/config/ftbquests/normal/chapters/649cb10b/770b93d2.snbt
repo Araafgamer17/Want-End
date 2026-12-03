@@ -1,0 +1,26 @@
+{
+	x: 2.0d,
+	y: 0.0d,
+	dependencies: [
+		"f47781fc"
+	],
+	tasks: [{
+		uid: "0dadfe0a",
+		type: "item",
+		items: [{
+			item: "enderio:block_sag_mill"
+		}]
+	},
+	{
+		uid: "08f91b50",
+		type: "item",
+		items: [{
+			item: "enderio:item_basic_capacitor"
+		}]
+	}],
+	rewards: [{
+		uid: "82ee05e7",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

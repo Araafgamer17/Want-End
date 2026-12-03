@@ -1,0 +1,30 @@
+{
+	x: 6.5d,
+	y: 12.5d,
+	dependencies: [
+		"794c59d2"
+	],
+	tasks: [{
+		uid: "52680cb8",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "ironbackpacks:backpack",
+			tag: {
+				packInfo: {
+					upgrade: [],
+					type: "ironbackpacks:gold",
+					spec: "UPGRADE"
+				}
+			}
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "e9c9589e",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

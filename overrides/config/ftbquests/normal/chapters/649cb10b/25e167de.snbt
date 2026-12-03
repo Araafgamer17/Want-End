@@ -1,0 +1,19 @@
+{
+	x: 31.5d,
+	y: 7.0d,
+	dependencies: [
+		"36f4a8fc"
+	],
+	tasks: [{
+		uid: "896dd9d4",
+		type: "item",
+		items: [{
+			item: "functionalstoragelegacy:oak_4"
+		}]
+	}],
+	rewards: [{
+		uid: "5da6c830",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

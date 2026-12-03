@@ -1,0 +1,23 @@
+{
+	title: "Raid a Batter Tower",
+	x: -2.5d,
+	y: 1.0d,
+	text: [
+		"Fine a Battel Tower and loot all the chast."
+	],
+	dependencies: [
+		"89f7525a"
+	],
+	tasks: [{
+		uid: "f5354700",
+		type: "kill",
+		icon: "minecraft:monster_egg 1 2",
+		entity: "battletowers:golem",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "a8d2cb4e",
+		type: "xp_levels",
+		xp_levels: 8
+	}]
+}

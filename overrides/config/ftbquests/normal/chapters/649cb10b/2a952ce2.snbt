@@ -1,0 +1,22 @@
+{
+	x: 14.0d,
+	y: 2.0d,
+	dependencies: [
+		"e2badf59"
+	],
+	tasks: [{
+		uid: "539b6516",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "bountifulbaubles:shieldankh",
+			tag: {
+				HideFlags: 2
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

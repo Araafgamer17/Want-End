@@ -1,0 +1,19 @@
+{
+	x: 22.0d,
+	y: 5.5d,
+	dependencies: [
+		"df521998"
+	],
+	tasks: [{
+		uid: "19a6f43b",
+		type: "item",
+		items: [{
+			item: "refinedstorage:grid 1 1"
+		}]
+	}],
+	rewards: [{
+		uid: "bf004634",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

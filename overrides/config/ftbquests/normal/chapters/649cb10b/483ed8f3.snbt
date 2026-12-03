@@ -1,0 +1,33 @@
+{
+	icon: "twilightforest:trophy 1 1",
+	x: 14.5d,
+	y: -1.0d,
+	dependencies: [
+		"5eb8b6aa"
+	],
+	tasks: [{
+		uid: "c510a690",
+		type: "kill",
+		entity: "twilightforest:lich",
+		value: 1L
+	},
+	{
+		uid: "a034a6d8",
+		type: "item",
+		items: [{
+			item: "twilightforest:trophy 1 1"
+		}]
+	}],
+	rewards: [{
+		uid: "ed6c4f47",
+		type: "toast",
+		title: "You kill Lich",
+		icon: "twilightforest:trophy 1 1",
+		auto: "enabled"
+	},
+	{
+		uid: "4f7e7509",
+		type: "item",
+		item: "twilightforest:miniature_structure 1 6"
+	}]
+}

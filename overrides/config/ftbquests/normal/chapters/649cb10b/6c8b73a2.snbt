@@ -1,0 +1,20 @@
+{
+	x: 23.5d,
+	y: 5.5d,
+	dependencies: [
+		"b66587b8"
+	],
+	tasks: [{
+		uid: "b42ac715",
+		type: "item",
+		items: [{
+			item: "refinedstorage:upgrade 1 1"
+		}],
+		count: 4L
+	}],
+	rewards: [{
+		uid: "0a963d00",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

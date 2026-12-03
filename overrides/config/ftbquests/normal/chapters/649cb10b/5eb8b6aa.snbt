@@ -1,0 +1,35 @@
+{
+	title: "Find NAGA and Kill it",
+	icon: "twilightforest:trophy",
+	x: 13.0d,
+	y: -1.0d,
+	dependencies: [
+		"bee6a592"
+	],
+	tasks: [{
+		uid: "8168fc41",
+		type: "item",
+		items: [{
+			item: "twilightforest:trophy"
+		}]
+	},
+	{
+		uid: "d7df5820",
+		type: "kill",
+		entity: "twilightforest:naga",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "999efb0e",
+		type: "toast",
+		title: "You kill NAGA!!",
+		icon: "twilightforest:trophy",
+		team_reward: false,
+		auto: "enabled"
+	},
+	{
+		uid: "9157ee32",
+		type: "item",
+		item: "twilightforest:miniature_structure 1 5"
+	}]
+}

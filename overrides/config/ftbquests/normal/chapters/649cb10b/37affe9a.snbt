@@ -1,0 +1,40 @@
+{
+	x: -1.0d,
+	y: 0.0d,
+	dependencies: [
+		"c1b59640"
+	],
+	tasks: [{
+		uid: "da7e2e8c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "mekanismgenerators:generator",
+			Damage: 6s
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "906caa07",
+		type: "item",
+		items: [{
+			id: "mekanism:transmitter",
+			tag: {
+				tier: 0
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "4486d6f9",
+		type: "item",
+		item: {
+			id: "mekanism:transmitter",
+			tag: {
+				tier: 0
+			}
+		},
+		count: 8
+	}]
+}

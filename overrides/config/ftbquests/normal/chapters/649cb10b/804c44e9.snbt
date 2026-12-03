@@ -1,0 +1,19 @@
+{
+	x: 9.5d,
+	y: 5.0d,
+	dependencies: [
+		"19de7ff8"
+	],
+	tasks: [{
+		uid: "75d522f6",
+		type: "item",
+		items: [{
+			item: "fluxnetworks:herculeanfluxstorage"
+		}]
+	}],
+	rewards: [{
+		uid: "fec60df2",
+		type: "xp_levels",
+		xp_levels: 5
+	}]
+}

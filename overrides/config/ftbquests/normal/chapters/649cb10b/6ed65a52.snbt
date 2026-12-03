@@ -1,0 +1,29 @@
+{
+	x: 2.0d,
+	y: 1.0d,
+	dependencies: [
+		"f85b058e",
+		"f47781fc"
+	],
+	tasks: [{
+		uid: "a38f9a21",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "mekanism:machineblock",
+			Damage: 4s
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "60632d4c",
+		type: "item",
+		item: {
+			id: "galacticraftcore:battery",
+			tag: {},
+			Damage: 100s
+		}
+	}]
+}

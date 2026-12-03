@@ -1,0 +1,19 @@
+{
+	x: 11.5d,
+	y: 5.0d,
+	dependencies: [
+		"9ea3008a"
+	],
+	tasks: [{
+		uid: "91aa1cb9",
+		type: "item",
+		items: [{
+			item: "toolbelt:pouch"
+		}]
+	}],
+	rewards: [{
+		uid: "1267cef2",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

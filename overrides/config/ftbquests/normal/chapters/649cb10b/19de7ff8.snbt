@@ -1,0 +1,20 @@
+{
+	x: 9.5d,
+	y: 3.5d,
+	dependencies: [
+		"634d99f6"
+	],
+	tasks: [{
+		uid: "d259ea94",
+		type: "item",
+		items: [{
+			item: "fluxnetworks:fluxstorage"
+		}]
+	}],
+	rewards: [{
+		uid: "ed7d2765",
+		type: "item",
+		item: "fluxnetworks:flux",
+		count: 6
+	}]
+}

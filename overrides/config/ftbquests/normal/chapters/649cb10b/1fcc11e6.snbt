@@ -1,0 +1,20 @@
+{
+	x: -6.5d,
+	y: 6.5d,
+	dependencies: [
+		"fc7dfd5b"
+	],
+	tasks: [{
+		uid: "207dcca0",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:simulation_chamber"
+		}]
+	}],
+	rewards: [{
+		uid: "464527f8",
+		type: "item",
+		item: "deepmoblearning:soot_covered_redstone",
+		count: 16
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	x: 27.0d,
+	y: 8.5d,
+	dependencies: [
+		"067ceef0"
+	],
+	tasks: [{
+		uid: "b3f54e09",
+		type: "item",
+		items: [{
+			item: "ironchest:iron_chest 1 3"
+		}]
+	}],
+	rewards: [{
+		uid: "3866afe0",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

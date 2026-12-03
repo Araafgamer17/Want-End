@@ -1,0 +1,27 @@
+{
+	x: 9.5d,
+	y: -4.0d,
+	dependencies: [
+		"295e28cb"
+	],
+	tasks: [{
+		uid: "ecfea070",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "redstonearsenal:armor.helmet_flux",
+			tag: {
+				Energy: 800000
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6fdf1ec6",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

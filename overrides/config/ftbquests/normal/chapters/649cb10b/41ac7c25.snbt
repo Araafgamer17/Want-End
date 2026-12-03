@@ -1,0 +1,32 @@
+{
+	x: 5.0d,
+	y: 0.0d,
+	dependencies: [
+		"d1d62ded"
+	],
+	tasks: [{
+		uid: "04382a06",
+		type: "item",
+		items: [{
+			item: "eplus:advanced_table"
+		}]
+	},
+	{
+		uid: "b9452a65",
+		type: "item",
+		items: [{
+			item: "minecraft:bookshelf"
+		}]
+	}],
+	rewards: [{
+		uid: "c006b614",
+		type: "xp_levels",
+		xp_levels: 30
+	},
+	{
+		uid: "be33a7fb",
+		type: "item",
+		item: "minecraft:book",
+		count: 16
+	}]
+}

@@ -1,0 +1,25 @@
+{
+	x: 11.5d,
+	y: 8.5d,
+	dependencies: [
+		"64d78b92"
+	],
+	size: 1.5d,
+	tasks: [{
+		uid: "39df5d0c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "bhc:heart_amulet"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "4d3c6f26",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

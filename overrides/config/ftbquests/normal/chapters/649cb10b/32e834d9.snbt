@@ -1,0 +1,20 @@
+{
+	x: 19.0d,
+	y: 7.0d,
+	dependencies: [
+		"df5a9b37",
+		"4dd79c54"
+	],
+	tasks: [{
+		uid: "f58d85c0",
+		type: "item",
+		items: [{
+			item: "refinedstorage:fluid_storage_part"
+		}]
+	}],
+	rewards: [{
+		uid: "02f30d6d",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

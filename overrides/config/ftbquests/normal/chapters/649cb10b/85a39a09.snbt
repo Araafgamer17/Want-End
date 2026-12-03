@@ -1,0 +1,30 @@
+{
+	x: 11.5d,
+	y: 4.0d,
+	dependencies: [
+		"e2badf59"
+	],
+	tasks: [{
+		uid: "827e2789",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"astralsorcery:cap_item_amulet_holder": {}
+			},
+			id: "bountifulbaubles:disintegrationtablet"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "83f25137",
+		type: "xp_levels",
+		xp_levels: 1
+	},
+	{
+		uid: "942704da",
+		type: "item",
+		item: "bountifulbaubles:spectralsilt",
+		count: 8
+	}]
+}

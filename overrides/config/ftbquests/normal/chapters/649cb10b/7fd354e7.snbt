@@ -1,0 +1,19 @@
+{
+	x: 1.0d,
+	y: 4.5d,
+	dependencies: [
+		"de1fb4e7"
+	],
+	tasks: [{
+		uid: "a728342c",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:pristine_matter_spider"
+		}]
+	}],
+	rewards: [{
+		uid: "0f8e0498",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

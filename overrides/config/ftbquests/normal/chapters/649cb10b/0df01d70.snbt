@@ -1,0 +1,19 @@
+{
+	x: 0.5d,
+	y: -2.0d,
+	dependencies: [
+		"be12c384"
+	],
+	tasks: [{
+		uid: "936081bc",
+		type: "item",
+		items: [{
+			item: "cyclicmagic:ender_torch"
+		}]
+	}],
+	rewards: [{
+		uid: "6c82519c",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	x: 20.5d,
+	y: 0.0d,
+	dependencies: [
+		"3918915e"
+	],
+	tasks: [{
+		uid: "be160fda",
+		type: "item",
+		items: [{
+			item: "twilightforest:maze_map_empty"
+		}]
+	}],
+	rewards: [{
+		uid: "0019e6b9",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}
